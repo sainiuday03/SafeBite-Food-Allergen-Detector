@@ -9,3 +9,4 @@ tfidf_vectorizer.pkl
 Products/
 rec_cache.json
 .vscode/
+users.db
